@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂二猫云**
 >
-> [访问官网](https://eoht.net/serve/airport/2mao) · <a href="#2mao-vpn-plans">查看套餐与优惠</a> · <a href="#2mao-speed-test">查看测速与解锁</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/2mao" target="_blank" rel="sponsored noreferrer">访问官网</a> · <a href="#2mao-vpn-plans">查看套餐与优惠</a> · <a href="#2mao-speed-test">查看测速与解锁</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付小包 ¥89/年、60GB/月；另有 ¥13/月、60GB 的月付小包，可按付款周期选择。
 > - **服务方式**：主打全 IEPL、原生 IP 与全天客服，订阅兼容常用客户端；更多档位与使用场景见套餐和测速记录。
