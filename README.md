@@ -1,6 +1,6 @@
 <a id="2mao-vpn-review"></a>
 
-# 二猫云(2mao)VPN官网注册地址｜真实测速｜价格与套餐详解
+# 二猫云机场（2mao）VPN评测：官网入口、IEPL 套餐与年付小包
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/2mao) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -11,10 +11,10 @@
 >
 > - **入门方案**：年付小包 ¥89/年、60GB/月；另有 ¥13/月、60GB 的月付小包，可按付款周期选择。
 > - **服务方式**：主打全 IEPL、原生 IP 与全天客服，订阅兼容常用客户端；更多档位与使用场景见套餐和测速记录。
-> - **优惠限制**：8 折码**不适用于年付小包**，其他套餐以结算页显示为准；先核对所选套餐，再确认优惠是否生效。
+> - **专属优惠**：`ermao888` 享 8 折。**¥89 年付小包不参与**，适用的常规年付套餐可在年付标价上再打 8 折。
 >
 
-二猫云（2mao）主打 IEPL 机场订阅，常见叫法包括“二猫云 VPN”“二猫云梯子”和“二猫云机场”。它提供原生 IP 代理节点并兼容常用客户端；页面的 ¥89 年付小包适合低流量用户，需要按月付款或更多流量时，再比较其他档位的线路和使用场景。
+二猫云（2mao）主打 IEPL 专线，提供原生 IP 节点。低流量用户可在两种 60GB/月的小包中选择付款周期，常规套餐每月提供 130GB 至 850GB。
 
 <a id="2mao-official-website"></a>
 
@@ -34,7 +34,7 @@
 
 - 原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等流媒体；
 - 支持 **ChatGPT、Copilot、Gemini、TikTok** 等服务；
-- 可配合 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket** 使用；
+- 通用订阅兼容 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**，可[按设备查看安装与导入方法](https://eoht.net/serve/antiwall/summary)。
 - 除热门地区外也提供页面列出的小众地区节点。
 
 <a id="2mao-vpn-plans"></a>
@@ -45,7 +45,7 @@
 >
 > - **8 折专属优惠码**（年付小包不支持）：`ermao888`
 > - **使用方法**：结账时输入优惠码并确认折扣生效。下表保留套餐标价，最终实付金额以结算页为准。
-> - **套餐周期优惠**：季付 9 折、年付 8 折、2 年付 7 折、3 年付 6 折；与优惠码能否叠加及最终实付金额以结算页为准。
+> - **套餐周期优惠**：套餐介绍列有季付 9 折、年付 8 折、两年付 7 折、三年付 6 折。符合条件的年付套餐输入 `ermao888` 后，按表中年付标价再打 8 折。
 > - **新手建议**：轻度使用选**年付小包**，日常流媒体与 AI 工具推荐**橘猫畅玩版 / 牛奶猫尊享版**。
 >
 
@@ -102,7 +102,7 @@ Unknown 表示该项检测未确定。各节点的单次 HTTPS 延迟与吞吐�
 
 页面列有原生 IP 节点对 Netflix、YouTube、ChatGPT、Gemini 等流媒体与 AI 服务的支持；实际使用时应选择对应节点。
 
-还可比较低门槛年付的[速界](https://eoht.net/serve/airport/sujie)和[星岛梦](https://eoht.net/serve/airport/xdm)，并继续查看[IEPL/IPLC 线路选择](https://eoht.net/serve/routes/selection)、[流媒体指南](https://eoht.net/streaming/summary)、[AI 指南](https://eoht.net/ai/summary)与[客户端教程](https://eoht.net/serve/antiwall/summary)。
+还可比较低门槛年付的[速界](https://eoht.net/serve/airport/sujie)和[星岛梦](https://eoht.net/serve/airport/xdm)，并继续查看[IEPL/IPLC 线路选择](https://eoht.net/serve/routes/selection)、[流媒体指南](https://eoht.net/streaming/summary)与[AI 指南](https://eoht.net/ai/summary)。
 
 [立即购买二猫云套餐](https://eoht.net/serve/airport/2mao)
 
